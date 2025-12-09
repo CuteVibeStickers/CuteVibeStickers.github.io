@@ -1,2 +1,1 @@
-# CuteVibeStickers.github.io
-Official website for Stickers – digital aesthetic stickers store.
+My digital sticker store website.
